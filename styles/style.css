@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+    background-color: rgb(255, 183, 195)
+}
+
+.patrick{
+    display: flex;
+    margin: auto;
+    transition: 0.3s;
+}
+
+.patrick:hover{
+    width: 283px;
+}
+
+.cabecalho{
+    background-color: rgb(69, 139, 69);
+    
+}
+
+.cabecalho-titulo{
+    text-align: center;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.cabecalho-titulo:hover{
+    font-size: 37px;
+    color: black;
+}
+
+#burguer{
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    display: block;
+    text-align: center;
+}
+
+.cabecalho-menu{
+    display: none;
+}
+
+.cabecalho-menu-lista{
+    /* tira o marcador da lista */
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+.cabecalho-menu-lista-link{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    display: block;
+    border-top: 2px solid rgb(104, 181, 104);
+    text-align: center;
+}
+
+.cabecalho-menu-lista-link:hover{
+    background-color: rgb(104, 181, 104)
+}
+
+.conteudo{
+    width: 70vw;
+    margin: auto;
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.conteudo-artigo-titulo{
+    padding-bottom: 20px;
+}
+
+.conteudo-artigo-texto{
+    text-align: center;
+    text-indent: 20px;
+}
